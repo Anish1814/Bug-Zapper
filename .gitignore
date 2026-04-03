@@ -39,3 +39,27 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE / editor
+.vscode/
+.idea/
+
+# logs
+*.log
+
+# OS
+Thumbs.db
+ehthumbs.db
+
+# local env and secrets
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# lock files if using alternate package manager
+package-lock.json
+
+# optional workspace files
+*.sublime-workspace
+*.sublime-project
